@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+.section {
+    background-image: url("../src/assets/uae-4-2048x1367\ 2.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.class {
+    background-image: url("../src/assets/Group\ 757.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.footer {
+    background-image: url("../src/assets/Group\ 870.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.class1 {
+    background-image: url("../src/assets/Rectangle\ 1992.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.class2{
+    background-image: url("../src/assets/Group\ 815.svg ");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.section8 {
+    background-image: url("../src/assets/Group\ 796.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
